@@ -1,0 +1,10 @@
+# Demo Video Script & Storyboard (5-Minute Walkthrough)
+
+| Segment | Time | Screen / Asset Shown | Narration & Key Talking Points |
+|---|---|---|---|
+| **1. Intro & Problem** | 0:00–0:45 | `docs/er_diagram.png` & Project Structure | Introduce the **Student Academic Performance Analytics System** built with Python, Oracle SQL/PL-SQL, and Power BI. Highlight the scale: 550+ students, 5 departments, 6 semesters, 210 subjects, 23,000+ records. |
+| **2. Data & Dirty-Data Challenge** | 0:45–1:35 | Terminal running `generate_data.py` & `data/manual_verification.csv` | Explain seeded reproducibility (`RANDOM_SEED=42`), deliberate dirty-data injections (duplicates, missing IDs, marks > max, attendance > 100%, negative attendance, zero classes), and 25 manually verified edge-case students. |
+| **3. Oracle SQL / PL-SQL Architecture** | 1:35–2:35 | `sql/01_schema.sql` through `08_tests.sql` | Walk through relational constraints (`CHK_MARKS_LE_MAX`, `CHK_ATT_LE_CONDUCTED`), zero-safe `FN_ATTENDANCE_PCT`, configurable `GRADE_SCALE` & `CONFIG_THRESHOLDS`, `SP_CALCULATE_RESULTS`, audit triggers, views, and `DENSE_RANK()` analytic queries. |
+| **4. Python ETL, Alerts & Pytest** | 2:35–3:40 | Terminal running `reports.py` and `pytest -v` | Show the Data-Quality Report (`23,150` received -> `85` invalid caught, `50` corrected, `25/25` manual grade matches), Excel/PDF/PNG chart outputs, and the `12/12` pytest PASS/FAIL summary table. |
+| **5. Power BI 4-Page Dashboard** | 3:40–4:45 | Power BI Desktop (`Overall`, `Attendance`, `Performance`, `Student Details`) | Demonstrate star schema, slicers, `College > Dept > Sem > Subject` drill-down, attendance `<75%` vs `>90%` impact analysis, conditional formatting, and right-click drill-through to an individual student's 6-semester report card. |
+| **6. Wrap-up** | 4:45–5:00 | `CHECKLIST.md` & `reports/executive_analytics_report.pdf` | Summarize configurability (institutional rules override defaults) and business impact for faculty advisors and academic leadership. |

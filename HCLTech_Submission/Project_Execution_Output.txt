@@ -1,0 +1,252 @@
+==========================================================================================
+STUDENT PERFORMANCE AND ATTENDANCE DASHBOARD - ACTUAL EXECUTION OUTPUT
+==========================================================================================
+
+------------------------------------------------------------------------------------------
+1. DATASET GENERATION OUTPUT
+------------------------------------------------------------------------------------------
+Raw Generation Summary (seed=42):
+{
+  "seed": 42,
+  "regular_students": 550,
+  "manual_verification_students": 25,
+  "total_unique_students_expected": 575,
+  "subjects_count": 210,
+  "raw_student_rows": 587,
+  "raw_academic_record_rows": 23150,
+  "dirty_data_injected": {
+    "missing_marks_injected": 30,
+    "marks_above_max_injected": 20,
+    "attendance_above_100_injected": 18,
+    "negative_attendance_injected": 12,
+    "zero_classes_conducted_injected": 15,
+    "missing_student_id_injected": 10,
+    "duplicate_record_rows_injected": 25,
+    "duplicate_student_rows_injected": 12
+  }
+}
+Loaded shapes -> students_raw: (587, 8), subjects_raw: (210, 10), academic_records_raw: (23150, 21)
+
+------------------------------------------------------------------------------------------
+2. DATA CLEANING & MERGING OUTPUT
+------------------------------------------------------------------------------------------
+Student Cleaning Stats:
+{
+  "students_raw": 587,
+  "students_dropped_na": 0,
+  "students_dropped_dups": 12,
+  "students_cleaned": 575
+}
+Record Cleaning & Merging Stats:
+{
+  "dropped_missing_student_id": 10,
+  "dropped_duplicates": 25,
+  "corrected_records": 50,
+  "final_cleaned_records": 23115
+}
+Merged Cleaned Shape: (23115, 39) | Outliers Detected (IQR/Z-score): 183
+
+Sample Merged Records (20-Student Demonstration Subset, first 10 rows):
+student_id         name department  semester subject_code  total_marks  percentage  attendance_pct grade result_status
+   STU1001 Vihaan Menon        CSE         1       CSE101         78.8        78.8            75.0     A          PASS
+   STU1001 Vihaan Menon        CSE         1       CSE102         71.7        71.7            75.0     A          PASS
+   STU1001 Vihaan Menon        CSE         1       CSE103         99.3        99.3            75.0     O          PASS
+   STU1001 Vihaan Menon        CSE         1       CSE104         81.8        81.8            75.0    A+          PASS
+   STU1001 Vihaan Menon        CSE         1       CSE105         85.8        85.8            75.0    A+          PASS
+   STU1001 Vihaan Menon        CSE         1       CSE106         86.9        86.9            75.0    A+          PASS
+   STU1001 Vihaan Menon        CSE         2       CSE201         92.4        92.4            75.0     O          PASS
+   STU1001 Vihaan Menon        CSE         2       CSE202         77.0        77.0            75.0     A          PASS
+   STU1001 Vihaan Menon        CSE         2       CSE203         84.0        84.0            75.0    A+          PASS
+   STU1001 Vihaan Menon        CSE         2       CSE204         91.9        91.9            75.0     O          PASS
+
+------------------------------------------------------------------------------------------
+3. GRADE CALCULATION & PASS/FAIL PERCENTAGE
+------------------------------------------------------------------------------------------
+Full Dataset (23115 evaluations across 575 students):
+  Result Status Counts: {'PASS': 20732, 'FAIL': 1745, 'ABSENT': 607, 'MISSING_MARKS': 31}
+  Grade Counts:         {'B+': 4673, 'A': 4559, 'B': 3693, 'A+': 3225, 'O': 2313, 'C': 2269, 'F': 1745, 'AB': 607, 'INC': 31}
+  Pass Rate: 89.69% | Fail Rate: 7.55%
+
+20-Student Submission Subset (839 evaluations across 20 students):
+  Result Status Counts: {'PASS': 677, 'FAIL': 145, 'ABSENT': 16, 'MISSING_MARKS': 1}
+  Grade Counts:         {'F': 145, 'A': 137, 'B': 136, 'C': 118, 'B+': 109, 'O': 89, 'A+': 88, 'AB': 16, 'INC': 1}
+  Pass Rate: 80.69% | Fail Rate: 17.28%
+
+------------------------------------------------------------------------------------------
+4. STUDENT RANKING & TOPPER OUTPUT
+------------------------------------------------------------------------------------------
+20-Student Demonstration Ranking Summary:
+student_id             name department  subjects_evaluated  overall_avg_pct  overall_avg_attendance  total_backlogs performance_category overall_dense_rank dept_dense_rank
+   STU1009       Pari Reddy         CE                  41            74.17                   70.40               0                 Good                  1               1
+   STU1017       Vihaan Rao        ECE                  41            71.80                   86.79               0                 Good                  2               1
+   STU1003      Diya Pillai         ME                  42            71.41                   93.02               0                 Good                  3               1
+   STU1013   Zoya Choudhary         ME                  42            62.49                   91.98               0              Average                  4               2
+   STU1020 Atharv Choudhary         IT                  41            92.17                   98.56               1            Excellent               <NA>            <NA>
+   STU1001     Vihaan Menon        CSE                  41            89.97                   81.69               1            Excellent               <NA>            <NA>
+   STU1011       Pari Kumar        CSE                  41            84.05                   90.09               1                 Good               <NA>            <NA>
+   STU1008       Riya Menon         ME                  41            81.36                   65.01               1                 Good               <NA>            <NA>
+   STU1015       Myra Mehta         IT                  41            72.84                   98.63               1                 Good               <NA>            <NA>
+   STU1010      Varun Mehta         IT                  41            71.26                   85.98               1                 Good               <NA>            <NA>
+   STU1016      Aadhya Iyer        CSE                  41            65.14                   72.17               1              Average               <NA>            <NA>
+   STU1002       Neha Mehta        ECE                  41            56.42                   92.82               5              Average               <NA>            <NA>
+   STU1019     Karan Mishra         CE                  42            49.54                   90.54               6                 Poor               <NA>            <NA>
+   STU1004   Vihaan Agarwal         CE                  42            47.35                   67.95              11                 Poor               <NA>            <NA>
+   STU1007     Shreya Menon        ECE                  42            46.57                   82.93               7                 Poor               <NA>            <NA>
+   STU1006      Myra Tiwari        CSE                  40            44.43                   97.66              14                 Poor               <NA>            <NA>
+   STU1018      Rahul Verma         ME                  41            44.07                   87.55              17                 Poor               <NA>            <NA>
+   STU1012     Ayaan Saxena        ECE                  38            40.67                   67.02              24                 Poor               <NA>            <NA>
+   STU1014    Ananya Mishra         CE                  41            30.91                   77.41              32                 Poor               <NA>            <NA>
+   STU1005    Krishna Patel         IT                  42            30.34                   73.56              38                 Poor               <NA>            <NA>
+
+Full Dataset Top 10 Overall Toppers:
+student_id             name department  subjects_evaluated  overall_avg_pct  overall_avg_attendance overall_dense_rank
+    MAN020 Manual Verify 20         IT                   1           100.00                  100.00                  1
+    MAN001 Manual Verify 01        CSE                   1            95.00                   92.00                  2
+   STU1116    Aadhya Pillai        CSE                  42            93.92                   87.26                  3
+   STU1493    Ira Choudhary         ME                  42            92.98                   90.06                  4
+   STU1278     Dev Kulkarni         ME                  42            92.74                   97.71                  5
+   STU1320      Zoya Saxena         IT                  42            92.63                   92.01                  6
+   STU1131        Zoya Nair        CSE                  42            92.21                   93.59                  7
+    MAN021 Manual Verify 21        CSE                   1            92.00                   94.00                  8
+   STU1516      Saanvi Nair        CSE                  42            91.78                   84.76                  9
+   STU1176       Myra Verma        CSE                  42            91.54                   79.61                 10
+
+------------------------------------------------------------------------------------------
+5. DEPARTMENT-WISE & SUBJECT-WISE PERFORMANCE
+------------------------------------------------------------------------------------------
+Department-Wise Summary (Full Dataset):
+department  total_students  total_evaluations  avg_percentage  median_percentage  avg_attendance_pct  pass_count  fail_count  absent_count  low_attendance_records  pass_percentage
+       CSE             118               4628           72.46              73.60               85.21        4351         161           112                     713            94.01
+        CE             114               4623           67.87              68.55               83.38        4261         233           118                     853            92.17
+        IT             114               4621           66.95              67.80               83.17        4162         325           130                     859            90.07
+        ME             114               4622           66.94              67.70               81.80        4229         279           108                    1189            91.50
+       ECE             115               4621           59.27              59.60               80.07        3729         747           139                    1454            80.70
+
+20-Student Subset Department Summary:
+department  total_students  total_evaluations  avg_percentage  median_percentage  avg_attendance_pct  pass_count  fail_count  absent_count  low_attendance_records  pass_percentage
+       CSE               4                168           71.06              74.00               85.54         151          12             5                      31            89.88
+        IT               4                168           66.43              72.70               89.21         127          38             3                      28            75.60
+        ME               4                168           64.86              66.30               84.41         150          16             2                      42            89.29
+       ECE               4                167           54.06              52.55               82.37         131          31             5                      41            78.44
+        CE               4                168           50.47              48.50               76.61         118          48             1                      90            70.24
+
+Hardest 10 Subjects by Average % (Full Dataset):
+department  semester subject_code               subject_name  enrolled_students  avg_percentage  pass_percentage   difficulty_rating
+       ECE         6       ECE605          Hardware Security                110           45.78            54.55     HIGH_DIFFICULTY
+       ECE         6       ECE602             Low Power VLSI                110           46.28            60.00     HIGH_DIFFICULTY
+       ECE         5       ECE502      Optical Fiber Systems                110           48.60            61.82     HIGH_DIFFICULTY
+       ECE         5       ECE505           FPGA Prototyping                110           49.50            63.64     HIGH_DIFFICULTY
+       ECE         4       ECE402      Digital Communication                108           49.96            64.81     HIGH_DIFFICULTY
+       ECE         4       ECE405         Embedded C Systems                110           50.83            66.36     HIGH_DIFFICULTY
+       ECE         3       ECE302     Electromagnetic Fields                110           52.06            73.64     HIGH_DIFFICULTY
+       ECE         3       ECE305            Control Systems                110           52.54            73.64     HIGH_DIFFICULTY
+       ECE         2       ECE202 Analog Electronic Circuits                110           54.96            77.27     HIGH_DIFFICULTY
+       ECE         2       ECE205          Signals & Systems                110           55.01            76.36 MODERATE_DIFFICULTY
+
+------------------------------------------------------------------------------------------
+6. LOW-ATTENDANCE STUDENT LIST (< 75%)
+------------------------------------------------------------------------------------------
+Full Dataset Low/Critical Attendance Records (<75%): 5068
+20-Student Subset Low Attendance Records (<75%): 232 across 8 students
+
+Lowest 15 Attendance Records in 20-Student Subset:
+student_id           name department  semester subject_code  classes_conducted  classes_attended  attendance_pct
+   STU1012   Ayaan Saxena        ECE         6       ECE608                 40                22           55.00
+   STU1008     Riya Menon         ME         4        ME402                 59                34           57.63
+   STU1008     Riya Menon         ME         2        ME206                 38                22           57.89
+   STU1012   Ayaan Saxena        ECE         6       ECE606                 48                28           58.33
+   STU1012   Ayaan Saxena        ECE         6       ECE603                 53                31           58.49
+   STU1012   Ayaan Saxena        ECE         5       ECE502                 44                26           59.09
+   STU1008     Riya Menon         ME         5        ME502                 42                25           59.52
+   STU1008     Riya Menon         ME         1        ME105                 55                33           60.00
+   STU1012   Ayaan Saxena        ECE         6       ECE601                 40                24           60.00
+   STU1004 Vihaan Agarwal         CE         2        CE205                 51                31           60.78
+   STU1005  Krishna Patel         IT         3        IT306                 59                36           61.02
+   STU1008     Riya Menon         ME         1        ME103                 36                22           61.11
+   STU1008     Riya Menon         ME         5        ME507                 57                35           61.40
+   STU1004 Vihaan Agarwal         CE         4        CE404                 39                24           61.54
+   STU1004 Vihaan Agarwal         CE         4        CE407                 55                34           61.82
+
+------------------------------------------------------------------------------------------
+7. DATA-QUALITY REPORT & 25-STUDENT VERIFICATION
+------------------------------------------------------------------------------------------
+{
+  "raw_student_rows": 587,
+  "missing_student_id_rows": 0,
+  "duplicate_student_id_rows": 12,
+  "unique_valid_students": 575,
+  "total_records_received": 23150,
+  "valid_records": 23065,
+  "invalid_records": 85,
+  "missing_values_total_cells": 41,
+  "missing_student_ids": 10,
+  "duplicate_record_keys": 25,
+  "missing_marks_rows": 31,
+  "marks_above_max_rows": 20,
+  "negative_marks_rows": 0,
+  "attendance_above_100_rows": 18,
+  "negative_attendance_rows": 12,
+  "zero_classes_conducted_rows": 16,
+  "corrected_records": 50,
+  "dropped_missing_student_id_records": 10,
+  "dropped_duplicate_records": 25,
+  "final_cleaned_records": 23115,
+  "manual_verification_total": 25,
+  "manual_verification_passed": 25,
+  "manual_verification_failed": 0,
+  "all_manual_grades_match": true
+}
+
+------------------------------------------------------------------------------------------
+8. ORACLE DATABASE LOADER (--dry-run) & ENVIRONMENT STATUS
+------------------------------------------------------------------------------------------
+Command: python python/load_to_oracle.py --dry-run
+Exit Code: 0
+Output:
+2026-11-27 21:59:12 | INFO     | load_to_oracle | Dry-run mode: prepared Oracle batches without connecting -> {'students': 575, 'subjects': 210, 'marks': 23115, 'attendance': 23115}
+
+Environment Note: Oracle Database Server / SQL*Plus is not installed locally in this environment, so DDL/PL-SQL scripts (sql/01_schema.sql..08_tests.sql) were validated structurally and via Python batch dry-run, while live Oracle DB execution remains pending an Oracle instance connection via .env.
+
+------------------------------------------------------------------------------------------
+9. AUTOMATED PYTEST TEST RESULTS
+------------------------------------------------------------------------------------------
+Command: python -m pytest student-analytics/tests -v
+Exit Code: 0
+============================= test session starts =============================
+platform win32 -- Python 3.13.15, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\Maahi\AppData\Local\Programs\Python\Python313\python.exe
+cachedir: student-analytics\.pytest_cache
+rootdir: c:\Users\Maahi\OneDrive\Desktop\Student and attendance dashboard project
+plugins: anyio-4.15.1
+collecting ... collected 12 items
+
+student-analytics/tests/test_analytics_system.py::test_missing_marks_status_and_absent_handling PASSED [  8%]
+student-analytics/tests/test_analytics_system.py::test_duplicate_student_id_detected_and_cleaned PASSED [ 16%]
+student-analytics/tests/test_analytics_system.py::test_attendance_threshold_below_75_flagged_and_exact_75_not_flagged PASSED [ 25%]
+student-analytics/tests/test_analytics_system.py::test_attendance_above_100_marked_invalid PASSED [ 33%]
+student-analytics/tests/test_analytics_system.py::test_marks_above_maximum_marked_invalid PASSED [ 41%]
+student-analytics/tests/test_analytics_system.py::test_equal_marks_receive_equal_rank PASSED [ 50%]
+student-analytics/tests/test_analytics_system.py::test_zero_classes_conducted_no_division_by_zero PASSED [ 58%]
+student-analytics/tests/test_analytics_system.py::test_failed_student_receives_fail_grade PASSED [ 66%]
+student-analytics/tests/test_analytics_system.py::test_manual_verification_25_students_all_match PASSED [ 75%]
+student-analytics/tests/test_analytics_system.py::test_configurable_thresholds_override_behavior PASSED [ 83%]
+student-analytics/tests/test_analytics_system.py::test_analytics_outliers_and_alerts_generation PASSED [ 91%]
+student-analytics/tests/test_analytics_system.py::test_oracle_dry_run_and_sql_scripts_present PASSED [100%]
+
+======================= TEST PASS / FAIL SUMMARY TABLE ========================
+Test Case                                                      | Status
+-----------------------------------------------------------------------
+test_missing_marks_status_and_absent_handling                  | PASS  
+test_duplicate_student_id_detected_and_cleaned                 | PASS  
+test_attendance_threshold_below_75_flagged_and_exact_75_not_flagged | PASS  
+test_attendance_above_100_marked_invalid                       | PASS  
+test_marks_above_maximum_marked_invalid                        | PASS  
+test_equal_marks_receive_equal_rank                            | PASS  
+test_zero_classes_conducted_no_division_by_zero                | PASS  
+test_failed_student_receives_fail_grade                        | PASS  
+test_manual_verification_25_students_all_match                 | PASS  
+test_configurable_thresholds_override_behavior                 | PASS  
+test_analytics_outliers_and_alerts_generation                  | PASS  
+test_oracle_dry_run_and_sql_scripts_present                    | PASS  
+-----------------------------------------------------------------------
+TOTAL: 12 | PASSED: 12 | FAILED: 0
+============================= 12 passed in 4.34s ==============================

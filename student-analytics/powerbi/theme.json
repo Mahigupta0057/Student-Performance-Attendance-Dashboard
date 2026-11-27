@@ -1,0 +1,81 @@
+{
+  "name": "Student Academic Performance Analytics Theme",
+  "dataColors": [
+    "#1B365D",
+    "#2E86C1",
+    "#1E8449",
+    "#E68A00",
+    "#C0392B",
+    "#7D3C98",
+    "#16A085",
+    "#5D6D7E"
+  ],
+  "background": "#F4F6F9",
+  "foreground": "#1C2833",
+  "tableAccent": "#1B365D",
+  "good": "#1E8449",
+  "neutral": "#E68A00",
+  "bad": "#C0392B",
+  "maximum": "#1B365D",
+  "center": "#5DADE2",
+  "minimum": "#EAECEE",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 14,
+      "color": "#1B365D"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 11,
+      "color": "#1C2833"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#566573"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Bold",
+      "fontSize": 24,
+      "color": "#1B365D"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#D5D8DC" } },
+            "radius": 8
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#BDC3C7" } },
+            "position": "Outer",
+            "preset": "BottomRight"
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#F4F6F9" } },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

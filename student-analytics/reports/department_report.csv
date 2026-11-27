@@ -1,0 +1,6 @@
+department,total_students,total_evaluations,avg_percentage,median_percentage,avg_attendance_pct,pass_count,fail_count,absent_count,low_attendance_records,pass_percentage
+CSE,118,4628,72.46,73.6,85.21,4351,161,112,713,94.01
+CE,114,4623,67.87,68.55,83.38,4261,233,118,853,92.17
+IT,114,4621,66.95,67.8,83.17,4162,325,130,859,90.07
+ME,114,4622,66.94,67.7,81.8,4229,279,108,1189,91.5
+ECE,115,4621,59.27,59.6,80.07,3729,747,139,1454,80.7

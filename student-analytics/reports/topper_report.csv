@@ -1,0 +1,11 @@
+student_id,name,department,class,section,subjects_evaluated,total_marks_obtained,total_max_marks,overall_avg_pct,overall_avg_attendance,total_grade_points,failed_count,absent_count,missing_count,total_backlogs,cgpa_10pt,performance_category,overall_dense_rank,overall_min_rank,dept_dense_rank
+MAN020,Manual Verify 20,IT,IT-A,A,1,100.0,100,100.0,100.0,10.0,0,0,0,0,10.0,Excellent,1,1,1
+MAN001,Manual Verify 01,CSE,CSE-A,A,1,95.0,100,95.0,92.0,10.0,0,0,0,0,10.0,Excellent,2,2,1
+STU1116,Aadhya Pillai,CSE,CSE-B,B,42,4041.7,4300,93.92,87.26,9.761904761904763,0,0,0,0,9.76,Excellent,3,3,2
+STU1493,Ira Choudhary,ME,ME-A,A,42,4001.8,4300,92.98,90.06,9.714285714285714,0,0,0,0,9.71,Excellent,4,4,1
+STU1278,Dev Kulkarni,ME,ME-B,B,42,3978.9,4300,92.74,97.71,9.738095238095237,0,0,0,0,9.74,Excellent,5,5,2
+STU1320,Zoya Saxena,IT,IT-B,B,42,3988.2,4300,92.63,92.01,9.666666666666666,0,0,0,0,9.67,Excellent,6,6,2
+STU1131,Zoya Nair,CSE,CSE-B,B,42,3971.6,4300,92.21,93.59,9.69047619047619,0,0,0,0,9.69,Excellent,7,7,3
+MAN021,Manual Verify 21,CSE,CSE-A,A,1,92.0,100,92.0,94.0,10.0,0,0,0,0,10.0,Excellent,8,8,4
+STU1516,Saanvi Nair,CSE,CSE-C,C,42,3953.5,4300,91.78,84.76,9.523809523809524,0,0,0,0,9.52,Excellent,9,9,5
+STU1176,Myra Verma,CSE,CSE-B,B,42,3939.5,4300,91.54,79.61,9.619047619047619,0,0,0,0,9.62,Excellent,10,10,6

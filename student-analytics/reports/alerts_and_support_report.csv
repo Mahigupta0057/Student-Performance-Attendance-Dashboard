@@ -1,0 +1,375 @@
+student_id,name,department,class,overall_avg_pct,overall_avg_attendance,fail_count,support_reasons,risk_factor_count
+STU1542,Harsh Rao,ECE,ECE-B,31.7,73.43,29,Critical Attendance (<60.0%); Low Attendance (<75.0%); Performance Decline (>=10.0 pts); Subject Failure / Backlog,4
+STU1052,Siddharth Sharma,ECE,ECE-A,35.44,59.37,21,Critical Attendance (<60.0%); Low Attendance (<75.0%); Performance Decline (>=10.0 pts); Subject Failure / Backlog,4
+STU1172,Kavya Kulkarni,ECE,ECE-A,35.61,63.83,25,Critical Attendance (<60.0%); Low Attendance (<75.0%); Performance Decline (>=10.0 pts); Subject Failure / Backlog,4
+STU1012,Ayaan Saxena,ECE,ECE-C,40.67,67.07,20,Critical Attendance (<60.0%); Low Attendance (<75.0%); Performance Decline (>=10.0 pts); Subject Failure / Backlog,4
+STU1243,Aadhya Iyer,ME,ME-C,42.94,69.15,15,Critical Attendance (<60.0%); Low Attendance (<75.0%); Performance Decline (>=10.0 pts); Subject Failure / Backlog,4
+STU1372,Meera Gupta,ECE,ECE-C,43.06,70.53,15,Critical Attendance (<60.0%); Low Attendance (<75.0%); Performance Decline (>=10.0 pts); Subject Failure / Backlog,4
+STU1252,Harsh Pillai,ECE,ECE-C,43.37,68.77,17,Critical Attendance (<60.0%); Low Attendance (<75.0%); Performance Decline (>=10.0 pts); Subject Failure / Backlog,4
+STU1182,Krishna Bhat,ECE,ECE-B,48.82,60.15,11,Critical Attendance (<60.0%); Low Attendance (<75.0%); Performance Decline (>=10.0 pts); Subject Failure / Backlog,4
+STU1102,Saanvi Agarwal,ECE,ECE-C,49.05,69.84,12,Critical Attendance (<60.0%); Low Attendance (<75.0%); Performance Decline (>=10.0 pts); Subject Failure / Backlog,4
+STU1282,Saanvi Nair,ECE,ECE-C,75.46,68.51,1,Critical Attendance (<60.0%); Low Attendance (<75.0%); Performance Decline (>=10.0 pts); Subject Failure / Backlog,4
+STU1132,Atharv Saxena,ECE,ECE-C,25.04,69.46,38,Critical Attendance (<60.0%); Low Attendance (<75.0%); Subject Failure / Backlog,3
+STU1022,Riya Kumar,ECE,ECE-A,26.66,76.37,37,Low Attendance (<75.0%); Performance Decline (>=10.0 pts); Subject Failure / Backlog,3
+STU1253,Shaurya Mehta,ME,ME-A,28.4,68.61,38,Critical Attendance (<60.0%); Low Attendance (<75.0%); Subject Failure / Backlog,3
+STU1502,Aarohi Bhat,ECE,ECE-A,34.94,73.45,29,Low Attendance (<75.0%); Performance Decline (>=10.0 pts); Subject Failure / Backlog,3
+STU1470,Aadhya Kulkarni,IT,IT-B,34.97,60.17,27,Critical Attendance (<60.0%); Low Attendance (<75.0%); Subject Failure / Backlog,3
+STU1023,Aditya Tiwari,ME,ME-B,36.15,69.25,27,Critical Attendance (<60.0%); Low Attendance (<75.0%); Subject Failure / Backlog,3
+STU1255,Shaurya Iyer,IT,IT-C,36.3,62.71,27,Critical Attendance (<60.0%); Low Attendance (<75.0%); Subject Failure / Backlog,3
+STU1352,Reyansh Nair,ECE,ECE-A,38.75,63.53,16,Critical Attendance (<60.0%); Low Attendance (<75.0%); Subject Failure / Backlog,3
+STU1318,Ayaan Agarwal,ME,ME-C,40.11,65.11,17,Critical Attendance (<60.0%); Low Attendance (<75.0%); Subject Failure / Backlog,3
+STU1100,Rohan Tiwari,IT,IT-A,40.61,64.47,19,Critical Attendance (<60.0%); Low Attendance (<75.0%); Subject Failure / Backlog,3
+STU1214,Karan Mishra,CE,CE-A,41.1,61.25,15,Critical Attendance (<60.0%); Low Attendance (<75.0%); Subject Failure / Backlog,3
+STU1402,Pari Saxena,ECE,ECE-C,42.66,82.44,17,Low Attendance (<75.0%); Performance Decline (>=10.0 pts); Subject Failure / Backlog,3
+STU1133,Dev Rao,ME,ME-A,45.53,64.36,7,Critical Attendance (<60.0%); Low Attendance (<75.0%); Subject Failure / Backlog,3
+STU1185,Aarav Menon,IT,IT-B,47.13,66.56,8,Critical Attendance (<60.0%); Low Attendance (<75.0%); Subject Failure / Backlog,3
+STU1432,Arjun Menon,ECE,ECE-C,48.14,74.02,8,Low Attendance (<75.0%); Performance Decline (>=10.0 pts); Subject Failure / Backlog,3
+STU1040,Aarohi Agarwal,IT,IT-A,49.35,69.26,7,Critical Attendance (<60.0%); Low Attendance (<75.0%); Subject Failure / Backlog,3
+STU1202,Pranav Tiwari,ECE,ECE-A,49.38,70.48,9,Low Attendance (<75.0%); Performance Decline (>=10.0 pts); Subject Failure / Backlog,3
+STU1543,Krishna Pillai,ME,ME-C,50.61,67.48,6,Critical Attendance (<60.0%); Low Attendance (<75.0%); Subject Failure / Backlog,3
+STU1082,Ananya Joshi,ECE,ECE-A,51.57,68.28,5,Critical Attendance (<60.0%); Low Attendance (<75.0%); Subject Failure / Backlog,3
+STU1338,Kavya Banerjee,ME,ME-B,52.7,70.17,4,Critical Attendance (<60.0%); Low Attendance (<75.0%); Subject Failure / Backlog,3
+STU1362,Varun Patel,ECE,ECE-B,53.79,82.97,6,Low Attendance (<75.0%); Performance Decline (>=10.0 pts); Subject Failure / Backlog,3
+STU1122,Vihaan Choudhary,ECE,ECE-B,53.92,84.47,7,Low Attendance (<75.0%); Performance Decline (>=10.0 pts); Subject Failure / Backlog,3
+STU1326,Saanvi Choudhary,CSE,CSE-B,54.35,68.48,4,Critical Attendance (<60.0%); Low Attendance (<75.0%); Subject Failure / Backlog,3
+STU1382,Nandini Saxena,ECE,ECE-A,54.5,68.94,5,Low Attendance (<75.0%); Performance Decline (>=10.0 pts); Subject Failure / Backlog,3
+STU1448,Shreya Das,ME,ME-A,54.96,67.03,3,Critical Attendance (<60.0%); Low Attendance (<75.0%); Subject Failure / Backlog,3
+STU1417,Aadhya Reddy,ECE,ECE-C,56.19,84.9,3,Critical Attendance (<60.0%); Performance Decline (>=10.0 pts); Subject Failure / Backlog,3
+STU1032,Kabir Tiwari,ECE,ECE-B,56.93,70.34,3,Low Attendance (<75.0%); Performance Decline (>=10.0 pts); Subject Failure / Backlog,3
+STU1462,Diya Reddy,ECE,ECE-C,57.46,79.35,2,Critical Attendance (<60.0%); Low Attendance (<75.0%); Subject Failure / Backlog,3
+STU1112,Riya Nair,ECE,ECE-A,58.55,60.9,3,Critical Attendance (<60.0%); Low Attendance (<75.0%); Subject Failure / Backlog,3
+STU1528,Vihaan Tiwari,ME,ME-C,59.39,78.93,2,Critical Attendance (<60.0%); Low Attendance (<75.0%); Subject Failure / Backlog,3
+STU1482,Varun Iyer,ECE,ECE-B,59.93,69.92,2,Critical Attendance (<60.0%); Low Attendance (<75.0%); Subject Failure / Backlog,3
+STU1242,Shaurya Mishra,ECE,ECE-B,60.79,62.58,2,Critical Attendance (<60.0%); Low Attendance (<75.0%); Subject Failure / Backlog,3
+STU1512,Karan Pillai,ECE,ECE-B,61.65,79.23,3,Low Attendance (<75.0%); Performance Decline (>=10.0 pts); Subject Failure / Backlog,3
+STU1312,Reyansh Mehta,ECE,ECE-C,62.61,81.53,1,Low Attendance (<75.0%); Performance Decline (>=10.0 pts); Subject Failure / Backlog,3
+STU1422,Sneha Sharma,ECE,ECE-B,66.84,73.21,1,Low Attendance (<75.0%); Performance Decline (>=10.0 pts); Subject Failure / Backlog,3
+STU1442,Diya Reddy,ECE,ECE-A,69.77,65.41,0,Critical Attendance (<60.0%); Low Attendance (<75.0%); Performance Decline (>=10.0 pts),3
+MAN014,Manual Verify 14,IT,IT-B,25.0,55.0,1,Critical Attendance (<60.0%); Subject Failure / Backlog,2
+STU1212,Tanvi Rao,ECE,ECE-B,26.96,82.76,37,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1005,Krishna Patel,IT,IT-B,30.34,73.56,38,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1062,Neha Desai,ECE,ECE-B,30.87,83.33,32,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1014,Ananya Mishra,CE,CE-B,30.91,77.43,31,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1068,Zoya Singh,ME,ME-B,31.54,80.52,32,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1180,Vihaan Banerjee,IT,IT-C,31.67,80.01,34,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1452,Krishna Bhat,ECE,ECE-B,32.2,68.03,31,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1036,Zoya Nair,CSE,CSE-C,34.99,72.56,32,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1495,Ishaan Menon,IT,IT-C,35.13,82.58,24,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1072,Atharv Joshi,ECE,ECE-C,36.17,81.48,28,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1342,Harsh Tiwari,ECE,ECE-C,38.0,82.2,23,Performance Decline (>=10.0 pts); Subject Failure / Backlog,2
+MAN013,Manual Verify 13,IT,IT-A,39.0,70.0,1,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1222,Sai Desai,ECE,ECE-C,39.11,71.39,24,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1333,Ira Agarwal,ME,ME-C,40.74,79.57,18,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1386,Neha Tiwari,CSE,CSE-B,42.51,79.89,15,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1302,Shreya Reddy,ECE,ECE-B,42.59,76.03,18,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1137,Reyansh Tiwari,ECE,ECE-B,43.45,79.74,16,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1456,Tanvi Nair,CSE,CSE-C,45.22,72.94,12,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1267,Reyansh Gupta,ECE,ECE-C,45.41,97.96,12,Performance Decline (>=10.0 pts); Subject Failure / Backlog,2
+STU1209,Harsh Patel,CE,CE-B,45.75,95.15,14,Performance Decline (>=10.0 pts); Subject Failure / Backlog,2
+STU1464,Myra Singh,CE,CE-B,45.9,69.49,13,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1483,Nandini Das,ME,ME-C,46.04,75.5,13,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1279,Shreya Bhat,CE,CE-C,46.17,75.13,9,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1430,Neha Mishra,IT,IT-A,46.37,83.9,7,Critical Attendance (<60.0%); Subject Failure / Backlog,2
+STU1433,Varun Agarwal,ME,ME-A,46.68,74.52,13,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1128,Neha Reddy,ME,ME-B,46.86,69.84,11,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1092,Saanvi Agarwal,ECE,ECE-B,46.95,76.25,11,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1546,Pari Mehta,CSE,CSE-C,47.14,73.32,10,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1004,Vihaan Agarwal,CE,CE-A,47.35,67.95,11,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1332,Vivaan Nair,ECE,ECE-B,48.08,92.3,9,Performance Decline (>=10.0 pts); Subject Failure / Backlog,2
+STU1089,Riya Reddy,CE,CE-B,48.63,74.18,6,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1314,Rohan Kumar,CE,CE-B,49.04,80.32,9,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1358,Sneha Mishra,ME,ME-A,49.48,78.05,6,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1365,Saanvi Choudhary,IT,IT-B,49.73,80.35,7,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1507,Ishaan Singh,ECE,ECE-C,50.38,77.14,6,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1284,Ishaan Iyer,CE,CE-B,51.19,75.35,5,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1293,Ananya Saxena,ME,ME-B,51.34,80.39,4,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1210,Atharv Kulkarni,IT,IT-C,51.68,78.74,4,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1518,Aditya Banerjee,ME,ME-B,51.88,78.07,3,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1492,Myra Choudhary,ECE,ECE-C,51.97,77.81,5,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1536,Neha Iyer,CSE,CSE-B,52.05,96.38,5,Performance Decline (>=10.0 pts); Subject Failure / Backlog,2
+STU1515,Aarohi Kumar,IT,IT-B,52.09,74.48,3,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1501,Siddharth Banerjee,CSE,CSE-C,52.12,84.06,9,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1523,Riya Reddy,ME,ME-A,52.33,78.31,4,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1192,Nandini Iyer,ECE,ECE-C,52.53,71.55,6,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1305,Harsh Pillai,IT,IT-B,52.79,79.85,4,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1066,Aarohi Rao,CSE,CSE-C,52.82,80.88,5,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1409,Vivaan Patel,CE,CE-A,52.91,80.08,2,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1537,Tanvi Kulkarni,ECE,ECE-C,53.19,82.47,5,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1250,Nandini Mehta,IT,IT-A,53.24,76.85,4,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1080,Pari Menon,IT,IT-B,53.64,78.76,4,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1446,Vihaan Banerjee,CSE,CSE-B,54.06,83.92,3,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1150,Atharv Sharma,IT,IT-C,54.16,76.7,4,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1460,Shaurya Choudhary,IT,IT-A,54.73,76.46,4,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1539,Riya Reddy,CE,CE-B,55.03,83.2,4,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1188,Rahul Patel,ME,ME-B,55.11,72.98,2,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1478,Zoya Das,ME,ME-A,55.73,68.69,5,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1225,Pari Gupta,IT,IT-C,55.98,72.27,2,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1163,Dev Iyer,ME,ME-A,56.09,84.49,2,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1364,Riya Patel,CE,CE-A,56.54,79.67,2,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1498,Myra Choudhary,ME,ME-C,56.63,66.38,0,Critical Attendance (<60.0%); Low Attendance (<75.0%),2
+STU1413,Kavya Patel,ME,ME-B,56.78,80.55,2,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1146,Siddharth Gupta,CSE,CSE-B,56.82,82.59,3,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1408,Zoya Pillai,ME,ME-C,56.87,82.6,1,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1370,Shreya Bhat,IT,IT-A,57.14,70.42,1,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1475,Nandini Gupta,IT,IT-A,57.35,80.59,1,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1517,Shreya Singh,ECE,ECE-A,57.58,77.78,1,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1472,Sneha Desai,ECE,ECE-A,57.98,70.13,2,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1272,Ayaan Nair,ECE,ECE-B,58.03,90.13,3,Performance Decline (>=10.0 pts); Subject Failure / Backlog,2
+STU1503,Sai Saxena,ME,ME-B,58.83,78.99,2,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1059,Vivaan Reddy,CE,CE-B,59.51,83.14,1,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1273,Varun Verma,ME,ME-C,59.83,76.66,2,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1550,Vivaan Mehta,IT,IT-A,60.03,79.91,1,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1271,Riya Verma,CSE,CSE-A,60.16,73.51,2,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1392,Arjun Patel,ECE,ECE-B,60.49,76.6,2,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1303,Varun Kulkarni,ME,ME-C,60.6,76.88,1,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1283,Rahul Iyer,ME,ME-A,61.52,74.61,2,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1325,Harsh Pillai,IT,IT-A,62.85,84.93,1,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1350,Aditya Patel,IT,IT-B,63.1,70.54,0,Low Attendance (<75.0%); Performance Decline (>=10.0 pts),2
+STU1424,Reyansh Verma,CE,CE-A,63.53,75.7,1,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1393,Saanvi Das,ME,ME-C,63.7,69.22,0,Critical Attendance (<60.0%); Low Attendance (<75.0%),2
+STU1045,Tanvi Mishra,IT,IT-C,63.8,81.63,1,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1107,Zoya Mehta,ECE,ECE-B,64.04,71.85,0,Low Attendance (<75.0%); Performance Decline (>=10.0 pts),2
+STU1300,Meera Choudhary,IT,IT-C,64.32,71.26,1,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1415,Karan Sharma,IT,IT-A,64.68,77.51,0,Critical Attendance (<60.0%); Low Attendance (<75.0%),2
+STU1508,Pari Pillai,ME,ME-A,65.07,76.32,1,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1436,Aadhya Nair,CSE,CSE-A,65.74,84.67,0,Critical Attendance (<60.0%); Low Attendance (<75.0%),2
+STU1306,Varun Desai,CSE,CSE-C,66.14,72.84,0,Critical Attendance (<60.0%); Low Attendance (<75.0%),2
+STU1069,Kavya Sharma,CE,CE-C,66.85,74.33,1,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1538,Aadhya Reddy,ME,ME-A,67.4,69.88,1,Low Attendance (<75.0%); Subject Failure / Backlog,2
+STU1025,Pooja Menon,IT,IT-A,69.13,67.22,0,Critical Attendance (<60.0%); Low Attendance (<75.0%),2
+STU1028,Saanvi Verma,ME,ME-A,69.84,66.57,0,Critical Attendance (<60.0%); Low Attendance (<75.0%),2
+STU1159,Shreya Banerjee,CE,CE-C,70.45,62.56,0,Critical Attendance (<60.0%); Low Attendance (<75.0%),2
+STU1196,Shreya Nair,CSE,CSE-A,71.72,79.09,0,Low Attendance (<75.0%); Performance Decline (>=10.0 pts),2
+STU1309,Ishaan Gupta,CE,CE-C,71.81,56.83,0,Critical Attendance (<60.0%); Low Attendance (<75.0%),2
+STU1246,Nandini Pillai,CSE,CSE-C,73.13,60.41,0,Critical Attendance (<60.0%); Low Attendance (<75.0%),2
+STU1298,Pranav Mishra,ME,ME-A,73.79,66.3,0,Critical Attendance (<60.0%); Low Attendance (<75.0%),2
+STU1292,Arjun Verma,ECE,ECE-A,74.07,79.95,0,Low Attendance (<75.0%); Performance Decline (>=10.0 pts),2
+STU1153,Myra Reddy,ME,ME-C,75.85,65.69,0,Critical Attendance (<60.0%); Low Attendance (<75.0%),2
+STU1322,Karan Desai,ECE,ECE-A,76.25,69.11,0,Critical Attendance (<60.0%); Low Attendance (<75.0%),2
+STU1401,Aarav Singh,CSE,CSE-B,76.72,74.38,0,Critical Attendance (<60.0%); Low Attendance (<75.0%),2
+STU1117,Aarav Menon,ECE,ECE-C,77.04,61.0,0,Critical Attendance (<60.0%); Low Attendance (<75.0%),2
+STU1091,Nandini Reddy,CSE,CSE-A,78.73,64.63,0,Critical Attendance (<60.0%); Low Attendance (<75.0%),2
+STU1421,Atharv Choudhary,CSE,CSE-A,80.17,61.7,0,Critical Attendance (<60.0%); Low Attendance (<75.0%),2
+STU1008,Riya Menon,ME,ME-B,81.36,65.12,0,Critical Attendance (<60.0%); Low Attendance (<75.0%),2
+STU1514,Vihaan Gupta,CE,CE-A,81.52,62.07,0,Critical Attendance (<60.0%); Low Attendance (<75.0%),2
+STU1311,Diya Desai,CSE,CSE-B,82.52,68.66,0,Critical Attendance (<60.0%); Low Attendance (<75.0%),2
+STU1035,Vihaan Desai,IT,IT-B,83.64,68.2,0,Critical Attendance (<60.0%); Low Attendance (<75.0%),2
+STU1450,Aditya Das,IT,IT-C,84.59,67.36,0,Critical Attendance (<60.0%); Low Attendance (<75.0%),2
+STU1029,Myra Reddy,CE,CE-B,88.35,66.12,0,Critical Attendance (<60.0%); Low Attendance (<75.0%),2
+STU1236,Shreya Mishra,CSE,CSE-B,89.86,64.53,0,Critical Attendance (<60.0%); Low Attendance (<75.0%),2
+STU1270,Myra Sharma,IT,IT-C,32.73,93.2,30,Subject Failure / Backlog,1
+STU1119,Neha Mehta,CE,CE-B,36.77,97.77,26,Subject Failure / Backlog,1
+MAN025,Manual Verify 25,CE,CE-A,38.0,75.0,1,Subject Failure / Backlog,1
+STU1429,Ishaan Verma,CE,CE-C,38.76,86.61,23,Subject Failure / Backlog,1
+STU1522,Ananya Kumar,ECE,ECE-C,39.26,86.06,25,Subject Failure / Backlog,1
+STU1240,Neha Patel,IT,IT-C,39.74,96.67,20,Subject Failure / Backlog,1
+STU1412,Sai Choudhary,ECE,ECE-A,42.32,92.14,16,Subject Failure / Backlog,1
+STU1265,Sneha Saxena,IT,IT-A,43.96,82.13,10,Subject Failure / Backlog,1
+STU1187,Ananya Kumar,ECE,ECE-A,44.04,98.23,12,Subject Failure / Backlog,1
+STU1018,Rahul Verma,ME,ME-C,44.07,87.52,16,Subject Failure / Backlog,1
+STU1026,Tanvi Nair,CSE,CSE-B,44.36,88.94,11,Subject Failure / Backlog,1
+STU1006,Myra Tiwari,CSE,CSE-C,44.43,97.69,12,Subject Failure / Backlog,1
+STU1262,Ayaan Mishra,ECE,ECE-A,44.81,92.23,14,Subject Failure / Backlog,1
+STU1549,Varun Menon,CE,CE-C,45.39,84.29,11,Subject Failure / Backlog,1
+STU1406,Vivaan Bhat,CSE,CSE-A,45.44,82.11,13,Subject Failure / Backlog,1
+STU1007,Shreya Menon,ECE,ECE-A,46.57,82.93,7,Subject Failure / Backlog,1
+STU1357,Shreya Menon,ECE,ECE-C,47.05,94.0,8,Subject Failure / Backlog,1
+STU1109,Vihaan Patel,CE,CE-A,47.28,91.57,7,Subject Failure / Backlog,1
+STU1042,Reyansh Mishra,ECE,ECE-C,47.44,92.71,12,Subject Failure / Backlog,1
+STU1144,Reyansh Rao,CE,CE-C,47.87,93.98,8,Subject Failure / Backlog,1
+STU1077,Sneha Singh,ECE,ECE-B,48.07,91.46,7,Subject Failure / Backlog,1
+STU1143,Diya Saxena,ME,ME-B,48.58,90.31,9,Subject Failure / Backlog,1
+STU1297,Ishaan Tiwari,ECE,ECE-C,48.68,84.49,6,Subject Failure / Backlog,1
+STU1490,Kabir Rao,IT,IT-A,49.19,90.51,5,Subject Failure / Backlog,1
+STU1019,Karan Mishra,CE,CE-A,49.54,90.54,6,Subject Failure / Backlog,1
+STU1219,Aarohi Saxena,CE,CE-C,49.99,94.79,6,Subject Failure / Backlog,1
+STU1344,Ananya Das,CE,CE-B,50.55,91.67,4,Subject Failure / Backlog,1
+STU1403,Shreya Menon,ME,ME-A,50.93,86.16,6,Subject Failure / Backlog,1
+STU1129,Pooja Patel,CE,CE-C,51.16,91.81,4,Subject Failure / Backlog,1
+STU1510,Vivaan Patel,IT,IT-C,51.19,96.66,4,Subject Failure / Backlog,1
+STU1269,Aadhya Patel,CE,CE-B,51.4,91.0,4,Subject Failure / Backlog,1
+STU1060,Ishaan Patel,IT,IT-C,52.18,98.23,2,Subject Failure / Backlog,1
+STU1226,Harsh Saxena,CSE,CSE-A,52.5,89.3,5,Subject Failure / Backlog,1
+STU1366,Shreya Mehta,CSE,CSE-C,52.56,84.14,5,Subject Failure / Backlog,1
+STU1147,Harsh Singh,ECE,ECE-C,52.67,82.83,4,Subject Failure / Backlog,1
+STU1328,Aarohi Kulkarni,ME,ME-A,52.8,85.74,1,Subject Failure / Backlog,1
+STU1426,Dev Mishra,CSE,CSE-C,53.27,92.15,4,Subject Failure / Backlog,1
+STU1375,Pranav Reddy,IT,IT-C,53.35,87.14,4,Subject Failure / Backlog,1
+STU1085,Rohan Sharma,IT,IT-A,54.43,92.1,6,Subject Failure / Backlog,1
+STU1489,Vihaan Rao,CE,CE-C,54.84,90.39,3,Subject Failure / Backlog,1
+STU1152,Aarav Bhat,ECE,ECE-B,54.88,87.7,4,Subject Failure / Backlog,1
+STU1405,Nikhil Tiwari,IT,IT-C,55.08,91.02,1,Subject Failure / Backlog,1
+STU1491,Ira Agarwal,CSE,CSE-B,55.35,98.58,2,Subject Failure / Backlog,1
+STU1416,Ishaan Iyer,CSE,CSE-B,55.43,86.28,2,Subject Failure / Backlog,1
+STU1373,Zoya Kumar,ME,ME-A,56.2,89.25,1,Subject Failure / Backlog,1
+STU1002,Neha Mehta,ECE,ECE-B,56.42,92.8,4,Subject Failure / Backlog,1
+STU1530,Ananya Singh,IT,IT-B,56.65,94.85,3,Subject Failure / Backlog,1
+STU1387,Aarav Banerjee,ECE,ECE-C,57.01,97.89,4,Subject Failure / Backlog,1
+STU1224,Pranav Saxena,CE,CE-B,57.24,89.14,1,Subject Failure / Backlog,1
+STU1124,Tanvi Joshi,CE,CE-A,57.59,97.19,2,Subject Failure / Backlog,1
+STU1307,Zoya Joshi,ECE,ECE-A,57.86,92.57,1,Subject Failure / Backlog,1
+STU1186,Rohan Choudhary,CSE,CSE-C,58.29,84.83,1,Subject Failure / Backlog,1
+STU1540,Ananya Pillai,IT,IT-C,58.41,86.53,1,Subject Failure / Backlog,1
+STU1527,Pari Tiwari,ECE,ECE-B,58.44,81.83,0,Low Attendance (<75.0%),1
+STU1223,Pari Choudhary,ME,ME-A,58.5,88.4,1,Subject Failure / Backlog,1
+STU1299,Ira Menon,CE,CE-B,58.5,73.56,0,Low Attendance (<75.0%),1
+STU1120,Pranav Choudhary,IT,IT-C,58.8,74.5,0,Low Attendance (<75.0%),1
+STU1454,Ananya Nair,CE,CE-A,59.2,85.38,1,Subject Failure / Backlog,1
+STU1136,Atharv Sharma,CSE,CSE-A,59.23,94.71,1,Subject Failure / Backlog,1
+STU1313,Kavya Iyer,ME,ME-A,59.39,74.69,0,Low Attendance (<75.0%),1
+STU1440,Myra Choudhary,IT,IT-B,59.65,90.7,1,Subject Failure / Backlog,1
+STU1289,Nandini Kulkarni,CE,CE-A,59.82,74.83,0,Low Attendance (<75.0%),1
+STU1486,Atharv Mehta,CSE,CSE-C,59.88,84.85,0,Low Attendance (<75.0%),1
+STU1317,Diya Joshi,ECE,ECE-B,59.89,88.68,3,Subject Failure / Backlog,1
+STU1419,Siddharth Nair,CE,CE-B,60.05,90.04,1,Subject Failure / Backlog,1
+STU1046,Diya Mishra,CSE,CSE-A,60.56,89.28,2,Subject Failure / Backlog,1
+STU1114,Siddharth Rao,CE,CE-C,60.78,81.54,0,Low Attendance (<75.0%),1
+STU1127,Ayaan Singh,ECE,ECE-A,60.93,85.13,1,Subject Failure / Backlog,1
+STU1207,Atharv Reddy,ECE,ECE-C,61.08,77.86,0,Low Attendance (<75.0%),1
+STU1206,Reyansh Iyer,CSE,CSE-B,61.12,89.21,1,Subject Failure / Backlog,1
+STU1157,Arjun Gupta,ECE,ECE-A,61.3,74.48,0,Low Attendance (<75.0%),1
+STU1449,Pari Verma,CE,CE-B,61.34,91.12,1,Subject Failure / Backlog,1
+STU1053,Zoya Menon,ME,ME-B,61.46,73.6,0,Low Attendance (<75.0%),1
+STU1329,Tanvi Choudhary,CE,CE-B,61.47,82.73,0,Low Attendance (<75.0%),1
+STU1288,Aarav Kumar,ME,ME-C,61.64,86.43,1,Subject Failure / Backlog,1
+STU1044,Vihaan Singh,CE,CE-B,61.81,71.07,0,Low Attendance (<75.0%),1
+STU1545,Neha Reddy,IT,IT-B,61.81,69.48,0,Low Attendance (<75.0%),1
+STU1233,Aarav Tiwari,ME,ME-B,61.95,79.95,0,Low Attendance (<75.0%),1
+STU1355,Saanvi Desai,IT,IT-A,62.07,84.45,1,Subject Failure / Backlog,1
+STU1500,Harsh Kulkarni,IT,IT-B,63.54,84.97,1,Subject Failure / Backlog,1
+STU1166,Myra Kumar,CSE,CSE-A,63.56,82.14,0,Low Attendance (<75.0%),1
+STU1230,Varun Patel,IT,IT-B,63.78,80.19,0,Low Attendance (<75.0%),1
+STU1239,Varun Sharma,CE,CE-B,64.03,81.01,0,Low Attendance (<75.0%),1
+STU1034,Sneha Kumar,CE,CE-A,64.09,86.65,0,Low Attendance (<75.0%),1
+STU1218,Diya Patel,ME,ME-B,64.21,75.96,0,Low Attendance (<75.0%),1
+STU1399,Harsh Desai,CE,CE-C,64.21,83.41,0,Critical Attendance (<60.0%),1
+STU1463,Ishaan Saxena,ME,ME-A,64.71,77.2,0,Low Attendance (<75.0%),1
+STU1506,Shaurya Mishra,CSE,CSE-B,64.73,83.3,0,Low Attendance (<75.0%),1
+STU1369,Shreya Kumar,CE,CE-C,64.79,74.72,0,Low Attendance (<75.0%),1
+STU1016,Aadhya Iyer,CSE,CSE-A,65.14,72.84,0,Low Attendance (<75.0%),1
+STU1221,Harsh Singh,CSE,CSE-B,65.66,90.67,1,Subject Failure / Backlog,1
+STU1260,Saanvi Das,IT,IT-B,65.69,77.02,0,Low Attendance (<75.0%),1
+STU1371,Siddharth Menon,CSE,CSE-B,65.84,95.89,1,Subject Failure / Backlog,1
+STU1050,Meera Reddy,IT,IT-B,65.86,80.53,0,Low Attendance (<75.0%),1
+STU1547,Varun Joshi,ECE,ECE-A,65.88,81.4,0,Low Attendance (<75.0%),1
+STU1130,Ayaan Das,IT,IT-A,66.13,97.94,1,Subject Failure / Backlog,1
+STU1184,Aadhya Singh,CE,CE-A,66.38,75.53,0,Low Attendance (<75.0%),1
+STU1316,Shreya Singh,CSE,CSE-A,66.51,77.59,0,Low Attendance (<75.0%),1
+STU1168,Aadhya Mishra,ME,ME-C,66.54,75.29,0,Low Attendance (<75.0%),1
+STU1383,Kabir Menon,ME,ME-B,66.97,70.97,0,Low Attendance (<75.0%),1
+STU1524,Ishaan Das,CE,CE-B,67.1,79.66,0,Low Attendance (<75.0%),1
+STU1160,Nandini Menon,IT,IT-A,67.3,84.17,0,Low Attendance (<75.0%),1
+STU1065,Aarohi Choudhary,IT,IT-B,67.34,76.71,0,Low Attendance (<75.0%),1
+STU1190,Nikhil Gupta,IT,IT-A,67.43,81.03,0,Low Attendance (<75.0%),1
+STU1164,Ishaan Sharma,CE,CE-B,67.73,78.72,0,Low Attendance (<75.0%),1
+STU1140,Aditya Verma,IT,IT-B,67.9,81.3,0,Low Attendance (<75.0%),1
+STU1339,Ira Patel,CE,CE-C,68.26,81.94,0,Low Attendance (<75.0%),1
+STU1343,Reyansh Mishra,ME,ME-A,68.49,83.68,0,Low Attendance (<75.0%),1
+STU1274,Diya Das,CE,CE-A,68.57,69.86,0,Low Attendance (<75.0%),1
+STU1476,Vihaan Singh,CSE,CSE-B,68.68,84.73,0,Performance Decline (>=10.0 pts),1
+STU1377,Vihaan Saxena,ECE,ECE-B,68.69,81.83,0,Low Attendance (<75.0%),1
+STU1021,Reyansh Menon,CSE,CSE-C,68.81,75.22,0,Low Attendance (<75.0%),1
+STU1158,Ishaan Choudhary,ME,ME-B,68.9,69.99,0,Low Attendance (<75.0%),1
+STU1259,Rahul Verma,CE,CE-A,68.93,83.66,0,Low Attendance (<75.0%),1
+STU1228,Ira Rao,ME,ME-C,69.16,71.28,0,Low Attendance (<75.0%),1
+STU1484,Kavya Singh,CE,CE-A,69.22,81.63,0,Low Attendance (<75.0%),1
+STU1216,Vihaan Banerjee,CSE,CSE-C,69.31,77.8,0,Low Attendance (<75.0%),1
+STU1324,Aadhya Kulkarni,CE,CE-C,69.44,74.38,0,Low Attendance (<75.0%),1
+STU1443,Siddharth Banerjee,ME,ME-B,69.47,80.57,0,Low Attendance (<75.0%),1
+STU1347,Nandini Saxena,ECE,ECE-B,69.48,74.11,0,Low Attendance (<75.0%),1
+STU1078,Diya Choudhary,ME,ME-C,70.07,81.56,0,Low Attendance (<75.0%),1
+STU1145,Myra Desai,IT,IT-A,70.23,77.33,0,Low Attendance (<75.0%),1
+STU1468,Diya Saxena,ME,ME-C,70.35,73.93,0,Low Attendance (<75.0%),1
+STU1027,Kabir Desai,ECE,ECE-C,70.36,73.79,0,Low Attendance (<75.0%),1
+STU1195,Rahul Reddy,IT,IT-C,70.74,95.45,0,Critical Attendance (<60.0%),1
+STU1457,Nikhil Tiwari,ECE,ECE-A,70.81,75.38,0,Low Attendance (<75.0%),1
+STU1151,Kabir Mishra,CSE,CSE-A,71.0,75.75,0,Low Attendance (<75.0%),1
+STU1108,Shreya Gupta,ME,ME-C,71.01,73.42,0,Low Attendance (<75.0%),1
+STU1304,Pranav Kulkarni,CE,CE-A,71.09,73.49,0,Low Attendance (<75.0%),1
+STU1244,Rohan Kulkarni,CE,CE-A,71.22,83.19,0,Low Attendance (<75.0%),1
+STU1295,Varun Pillai,IT,IT-A,71.59,80.75,0,Low Attendance (<75.0%),1
+STU1017,Vihaan Rao,ECE,ECE-B,71.8,86.79,0,Low Attendance (<75.0%),1
+STU1181,Varun Bhat,CSE,CSE-A,71.98,72.91,0,Low Attendance (<75.0%),1
+STU1073,Dev Pillai,ME,ME-A,72.0,82.16,0,Low Attendance (<75.0%),1
+STU1499,Myra Kumar,CE,CE-A,72.34,81.1,0,Low Attendance (<75.0%),1
+STU1057,Aarohi Desai,ECE,ECE-C,72.63,87.41,0,Performance Decline (>=10.0 pts),1
+STU1248,Atharv Joshi,ME,ME-B,73.05,79.25,0,Low Attendance (<75.0%),1
+STU1123,Meera Patel,ME,ME-C,73.09,82.07,0,Low Attendance (<75.0%),1
+STU1088,Pooja Desai,ME,ME-A,73.14,80.34,0,Low Attendance (<75.0%),1
+STU1425,Siddharth Das,IT,IT-B,73.14,75.32,0,Low Attendance (<75.0%),1
+STU1345,Diya Menon,IT,IT-C,73.54,83.01,0,Low Attendance (<75.0%),1
+STU1480,Harsh Joshi,IT,IT-C,73.58,83.1,0,Low Attendance (<75.0%),1
+STU1179,Reyansh Bhat,CE,CE-B,73.6,80.62,0,Low Attendance (<75.0%),1
+STU1134,Diya Kumar,CE,CE-B,73.67,71.97,0,Low Attendance (<75.0%),1
+STU1149,Varun Mehta,CE,CE-B,73.71,80.19,0,Low Attendance (<75.0%),1
+STU1058,Pari Rao,ME,ME-A,73.74,74.4,0,Low Attendance (<75.0%),1
+STU1275,Pari Agarwal,IT,IT-B,73.94,74.86,0,Low Attendance (<75.0%),1
+STU1435,Diya Sharma,IT,IT-C,74.05,84.97,0,Low Attendance (<75.0%),1
+STU1497,Ayaan Mehta,ECE,ECE-B,74.12,72.86,0,Low Attendance (<75.0%),1
+STU1009,Pari Reddy,CE,CE-C,74.17,70.53,0,Low Attendance (<75.0%),1
+STU1396,Vihaan Mehta,CSE,CSE-C,74.19,77.79,0,Low Attendance (<75.0%),1
+STU1327,Krishna Mishra,ECE,ECE-C,74.43,71.18,0,Low Attendance (<75.0%),1
+STU1199,Vivaan Nair,CE,CE-A,74.62,80.32,0,Low Attendance (<75.0%),1
+STU1156,Neha Agarwal,CSE,CSE-C,75.27,69.89,0,Low Attendance (<75.0%),1
+STU1087,Tanvi Banerjee,ECE,ECE-C,75.36,71.56,0,Low Attendance (<75.0%),1
+STU1086,Arjun Patel,CSE,CSE-B,75.41,79.46,0,Low Attendance (<75.0%),1
+STU1257,Varun Mishra,ECE,ECE-B,75.46,90.82,0,Performance Decline (>=10.0 pts),1
+STU1346,Dev Mishra,CSE,CSE-A,75.61,70.07,0,Low Attendance (<75.0%),1
+STU1173,Sneha Gupta,ME,ME-B,75.69,75.68,0,Low Attendance (<75.0%),1
+STU1141,Atharv Desai,CSE,CSE-C,75.88,85.87,0,Low Attendance (<75.0%),1
+STU1459,Myra Menon,CE,CE-C,75.92,81.4,0,Low Attendance (<75.0%),1
+STU1061,Diya Agarwal,CSE,CSE-A,75.94,84.62,0,Low Attendance (<75.0%),1
+MAN022,Manual Verify 22,ECE,ECE-A,76.0,74.0,0,Low Attendance (<75.0%),1
+STU1532,Sai Agarwal,ECE,ECE-A,76.08,82.15,0,Low Attendance (<75.0%),1
+STU1291,Vihaan Pillai,CSE,CSE-C,76.45,81.15,0,Low Attendance (<75.0%),1
+STU1319,Ishaan Singh,CE,CE-A,76.67,75.78,0,Low Attendance (<75.0%),1
+STU1055,Aadhya Agarwal,IT,IT-A,77.06,75.62,0,Low Attendance (<75.0%),1
+STU1105,Shaurya Menon,IT,IT-C,77.27,78.86,0,Low Attendance (<75.0%),1
+STU1126,Ayaan Desai,CSE,CSE-C,77.55,81.47,0,Low Attendance (<75.0%),1
+STU1361,Sai Saxena,CSE,CSE-A,77.57,86.59,0,Low Attendance (<75.0%),1
+STU1525,Neha Patel,IT,IT-C,78.02,78.98,0,Low Attendance (<75.0%),1
+STU1054,Zoya Choudhary,CE,CE-C,78.82,80.52,0,Low Attendance (<75.0%),1
+STU1162,Kavya Bhat,ECE,ECE-C,78.85,89.56,0,Performance Decline (>=10.0 pts),1
+STU1264,Sneha Reddy,CE,CE-C,78.89,80.26,0,Low Attendance (<75.0%),1
+MAN005,Manual Verify 05,ECE,ECE-B,79.0,59.0,0,Critical Attendance (<60.0%),1
+STU1363,Zoya Patel,ME,ME-C,79.57,79.61,0,Low Attendance (<75.0%),1
+STU1349,Riya Das,CE,CE-A,79.75,72.64,0,Low Attendance (<75.0%),1
+MAN004,Manual Verify 04,ECE,ECE-A,80.0,74.0,0,Low Attendance (<75.0%),1
+STU1520,Diya Mishra,IT,IT-A,80.37,77.36,0,Low Attendance (<75.0%),1
+STU1081,Dev Choudhary,CSE,CSE-C,80.52,79.21,0,Low Attendance (<75.0%),1
+STU1296,Siddharth Bhat,CSE,CSE-B,80.62,70.13,0,Low Attendance (<75.0%),1
+STU1287,Atharv Verma,ECE,ECE-B,80.71,74.57,0,Low Attendance (<75.0%),1
+STU1084,Pranav Nair,CE,CE-C,81.16,74.54,0,Low Attendance (<75.0%),1
+STU1083,Ananya Mishra,ME,ME-B,81.3,81.2,0,Low Attendance (<75.0%),1
+STU1534,Nandini Choudhary,CE,CE-C,81.43,70.51,0,Low Attendance (<75.0%),1
+STU1135,Kavya Das,IT,IT-C,81.54,78.27,0,Low Attendance (<75.0%),1
+STU1337,Meera Patel,ECE,ECE-A,81.69,80.42,0,Low Attendance (<75.0%),1
+STU1232,Shreya Mehta,ECE,ECE-A,82.33,77.51,0,Low Attendance (<75.0%),1
+STU1038,Pooja Desai,ME,ME-B,82.85,82.63,0,Low Attendance (<75.0%),1
+STU1494,Kavya Singh,CE,CE-B,83.82,79.21,0,Low Attendance (<75.0%),1
+STU1148,Myra Kulkarni,ME,ME-A,83.92,83.49,0,Critical Attendance (<60.0%),1
+STU1079,Sai Rao,CE,CE-A,84.18,82.21,0,Low Attendance (<75.0%),1
+STU1154,Pranav Rao,CE,CE-A,84.56,78.73,0,Low Attendance (<75.0%),1
+STU1098,Harsh Patel,ME,ME-B,84.95,83.18,0,Low Attendance (<75.0%),1
+STU1467,Shaurya Choudhary,ECE,ECE-B,85.01,73.17,0,Low Attendance (<75.0%),1
+STU1544,Siddharth Tiwari,CE,CE-A,85.3,80.09,0,Low Attendance (<75.0%),1
+STU1229,Sai Choudhary,CE,CE-A,85.87,76.77,0,Low Attendance (<75.0%),1
+STU1458,Ira Desai,ME,ME-B,86.28,78.92,0,Low Attendance (<75.0%),1
+STU1285,Meera Rao,IT,IT-C,86.58,74.81,0,Low Attendance (<75.0%),1
+STU1479,Ananya Choudhary,CE,CE-B,86.91,81.03,0,Low Attendance (<75.0%),1
+STU1290,Rahul Patel,IT,IT-B,86.94,74.66,0,Low Attendance (<75.0%),1
+STU1301,Kavya Menon,CSE,CSE-A,87.18,82.72,0,Low Attendance (<75.0%),1
+STU1170,Krishna Saxena,IT,IT-B,87.36,77.98,0,Low Attendance (<75.0%),1
+STU1397,Riya Mishra,ECE,ECE-A,88.03,82.51,0,Low Attendance (<75.0%),1
+STU1541,Sneha Tiwari,CSE,CSE-A,88.19,81.99,0,Low Attendance (<75.0%),1
+STU1360,Ishaan Das,IT,IT-C,88.98,81.58,0,Low Attendance (<75.0%),1
+STU1330,Aditya Gupta,IT,IT-C,89.03,76.81,0,Low Attendance (<75.0%),1
+STU1277,Varun Singh,ECE,ECE-A,89.42,80.26,0,Low Attendance (<75.0%),1
+STU1410,Neha Tiwari,IT,IT-B,89.42,76.25,0,Low Attendance (<75.0%),1
+STU1266,Ira Reddy,CSE,CSE-B,90.35,76.29,0,Low Attendance (<75.0%),1
+STU1110,Diya Bhat,IT,IT-B,90.74,75.87,0,Low Attendance (<75.0%),1
+STU1447,Pari Tiwari,ECE,ECE-C,90.95,73.3,0,Low Attendance (<75.0%),1
+STU1103,Aadhya Gupta,ME,ME-A,90.98,74.07,0,Low Attendance (<75.0%),1
+STU1051,Varun Nair,CSE,CSE-C,91.42,80.83,0,Low Attendance (<75.0%),1
+STU1176,Myra Verma,CSE,CSE-B,91.54,79.61,0,Low Attendance (<75.0%),1
+MAN015,Manual Verify 15,IT,IT-C,,65.0,0,Low Attendance (<75.0%),1

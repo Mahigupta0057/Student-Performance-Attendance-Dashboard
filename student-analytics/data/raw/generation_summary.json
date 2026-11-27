@@ -1,0 +1,19 @@
+{
+  "seed": 42,
+  "regular_students": 550,
+  "manual_verification_students": 25,
+  "total_unique_students_expected": 575,
+  "subjects_count": 210,
+  "raw_student_rows": 587,
+  "raw_academic_record_rows": 23150,
+  "dirty_data_injected": {
+    "missing_marks_injected": 30,
+    "marks_above_max_injected": 20,
+    "attendance_above_100_injected": 18,
+    "negative_attendance_injected": 12,
+    "zero_classes_conducted_injected": 15,
+    "missing_student_id_injected": 10,
+    "duplicate_record_rows_injected": 25,
+    "duplicate_student_rows_injected": 12
+  }
+}

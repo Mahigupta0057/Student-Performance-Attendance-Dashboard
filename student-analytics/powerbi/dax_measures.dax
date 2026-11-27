@@ -1,0 +1,229 @@
+// ============================================================================
+// Power BI DAX Measures Library
+// Project: Student Academic Performance Analytics System
+// Note: Threshold parameters default to institutional rules (75%, 60%, 40%, 90%)
+//       and can be adjusted dynamically via Power BI What-If Parameters.
+// ============================================================================
+
+// --- 1. CONFIGURABLE THRESHOLD PARAMETERS ---
+Attendance Min Threshold % =
+IF(
+    HASONEVALUE('Param_AttendanceThreshold'[Value]),
+    SELECTEDVALUE('Param_AttendanceThreshold'[Value]),
+    75
+)
+
+Attendance Critical Threshold % = 60
+Pass Mark Threshold % = 40
+Excellent Mark Threshold % = 90
+
+// --- 2. CORE VOLUME & KPI MEASURES ---
+Total Students =
+DISTINCTCOUNT('pbi_fact_academic_performance'[student_id])
+
+Total Subjects =
+DISTINCTCOUNT('pbi_fact_academic_performance'[subject_code])
+
+Total Evaluations =
+COUNTROWS('pbi_fact_academic_performance')
+
+Class Average % =
+ROUND(AVERAGE('pbi_fact_academic_performance'[percentage]), 2)
+
+Average Attendance % =
+VAR TotalConducted = SUM('pbi_fact_academic_performance'[classes_conducted])
+VAR TotalAttended  = SUM('pbi_fact_academic_performance'[classes_attended])
+RETURN
+IF(
+    TotalConducted > 0,
+    ROUND(DIVIDE(TotalAttended, TotalConducted, 0) * 100, 2),
+    0
+)
+
+Passed Evaluations =
+CALCULATE(
+    COUNTROWS('pbi_fact_academic_performance'),
+    'pbi_fact_academic_performance'[result_status] = "PASS"
+)
+
+Failed Count =
+CALCULATE(
+    COUNTROWS('pbi_fact_academic_performance'),
+    'pbi_fact_academic_performance'[result_status] = "FAIL"
+)
+
+Failed Students Distinct =
+CALCULATE(
+    DISTINCTCOUNT('pbi_fact_academic_performance'[student_id]),
+    'pbi_fact_academic_performance'[result_status] = "FAIL"
+)
+
+Absent Count =
+CALCULATE(
+    COUNTROWS('pbi_fact_academic_performance'),
+    'pbi_fact_academic_performance'[result_status] = "ABSENT"
+)
+
+Missing Marks Count =
+CALCULATE(
+    COUNTROWS('pbi_fact_academic_performance'),
+    'pbi_fact_academic_performance'[result_status] = "MISSING_MARKS"
+)
+
+Pass % =
+ROUND(DIVIDE([Passed Evaluations], [Total Evaluations], 0) * 100, 2)
+
+// --- 3. ATTENDANCE COMPLIANCE MEASURES ---
+Students Below Threshold =
+VAR MinAtt = [Attendance Min Threshold %]
+RETURN
+CALCULATE(
+    DISTINCTCOUNT('pbi_fact_academic_performance'[student_id]),
+    FILTER(
+        'pbi_fact_academic_performance',
+        'pbi_fact_academic_performance'[classes_conducted] > 0 &&
+        'pbi_fact_academic_performance'[attendance_pct] < MinAtt
+    )
+)
+
+Shortage Evaluations Count =
+VAR MinAtt = [Attendance Min Threshold %]
+RETURN
+CALCULATE(
+    COUNTROWS('pbi_fact_academic_performance'),
+    FILTER(
+        'pbi_fact_academic_performance',
+        'pbi_fact_academic_performance'[classes_conducted] > 0 &&
+        'pbi_fact_academic_performance'[attendance_pct] < MinAtt
+    )
+)
+
+Critical Attendance Students =
+CALCULATE(
+    DISTINCTCOUNT('pbi_fact_academic_performance'[student_id]),
+    FILTER(
+        'pbi_fact_academic_performance',
+        'pbi_fact_academic_performance'[classes_conducted] > 0 &&
+        'pbi_fact_academic_performance'[attendance_pct] < [Attendance Critical Threshold %]
+    )
+)
+
+// --- 4. TOPPER & RANKING MEASURES ---
+Student Avg Marks % =
+CALCULATE(
+    AVERAGE('pbi_fact_academic_performance'[percentage])
+)
+
+Student Overall Rank =
+IF(
+    HASONEVALUE('pbi_dim_student'[student_id]),
+    RANKX(
+        ALL('pbi_dim_student'),
+        [Student Avg Marks %],
+        ,
+        DESC,
+        DENSE
+    ),
+    BLANK()
+)
+
+Department Rank =
+IF(
+    HASONEVALUE('pbi_dim_student'[student_id]),
+    RANKX(
+        ALLEXCEPT('pbi_dim_student', 'pbi_dim_department'[dept_code]),
+        [Student Avg Marks %],
+        ,
+        DESC,
+        DENSE
+    ),
+    BLANK()
+)
+
+Overall Topper % =
+MAXX(
+    VALUES('pbi_dim_student'[student_id]),
+    [Student Avg Marks %]
+)
+
+Overall Topper Name =
+VAR TopScore = [Overall Topper %]
+VAR TopStudent =
+    TOPN(
+        1,
+        FILTER(
+            VALUES('pbi_dim_student'[student_name]),
+            CALCULATE([Student Avg Marks %]) = TopScore
+        ),
+        'pbi_dim_student'[student_name],
+        ASC
+    )
+RETURN
+CONCATENATEX(TopStudent, 'pbi_dim_student'[student_name], ", ")
+
+Lowest Performer % =
+MINX(
+    FILTER(
+        VALUES('pbi_dim_student'[student_id]),
+        NOT(ISBLANK([Student Avg Marks %]))
+    ),
+    [Student Avg Marks %]
+)
+
+// --- 5. SEMESTER-OVER-SEMESTER COMPARISON ---
+Previous Semester Avg % =
+VAR CurrentSem = MAX('pbi_dim_semester'[semester])
+RETURN
+IF(
+    CurrentSem > 1,
+    CALCULATE(
+        [Class Average %],
+        FILTER(ALL('pbi_dim_semester'), 'pbi_dim_semester'[semester] = CurrentSem - 1)
+    ),
+    BLANK()
+)
+
+Semester Change % =
+VAR PrevSem = [Previous Semester Avg %]
+RETURN
+IF(
+    NOT(ISBLANK(PrevSem)),
+    ROUND([Class Average %] - PrevSem, 2),
+    BLANK()
+)
+
+// --- 6. CONDITIONAL FORMATTING & DYNAMIC UX MEASURES ---
+Attendance Status Color =
+VAR Att = [Average Attendance %]
+RETURN
+SWITCH(
+    TRUE(),
+    Att < [Attendance Critical Threshold %], "#C0392B",
+    Att < [Attendance Min Threshold %], "#E68A00",
+    "#1E8449"
+)
+
+Result Status Color =
+VAR StatusVal = SELECTEDVALUE('pbi_fact_academic_performance'[result_status])
+RETURN
+SWITCH(
+    StatusVal,
+    "FAIL", "#C0392B",
+    "ABSENT", "#7F8C8D",
+    "MISSING_MARKS", "#8E44AD",
+    "PASS", "#1E8449",
+    "#1C2833"
+)
+
+Dynamic Page Title =
+VAR SelDept = IF(ISFILTERED('pbi_dim_department'[dept_name]), SELECTEDVALUE('pbi_dim_department'[dept_name], "Multiple Depts"), "All Departments")
+VAR SelSem  = IF(ISFILTERED('pbi_dim_semester'[semester_label]), SELECTEDVALUE('pbi_dim_semester'[semester_label], "Multiple Semesters"), "All Semesters")
+RETURN
+"Academic Performance Analytics | " & SelDept & " | " & SelSem
+
+Selected Student Summary =
+IF(
+    HASONEVALUE('pbi_dim_student'[student_id]),
+    SELECTEDVALUE('pbi_dim_student'[student_name]) & " (" & SELECTEDVALUE('pbi_dim_student'[student_id]) & ") - Rank #" & [Student Overall Rank],
+    "Select a single student for detailed profile"
+)
